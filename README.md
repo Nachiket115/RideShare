@@ -49,7 +49,9 @@ src
    ```bash
    ./mvnw spring-boot:run
 If successful, you should see:
+```nginx
 Tomcat started on port 8081
+```
 
 Authentication
 The application uses JWT for authentication.
@@ -68,11 +70,11 @@ Authentication
 Register
 POST /api/auth/register
 
-`{
+{
   "username": "user1",
   "password": "1234",
   "role": "ROLE_USER"
-}`
+}
 
 Login
 POST /api/auth/login
