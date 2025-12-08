@@ -53,7 +53,7 @@ If successful, you should see:
 Tomcat started on port 8081
 ```
 
-Authentication
+## Authentication
 
 The application uses JWT for authentication.
 
@@ -62,16 +62,17 @@ Send JWT tokens in the header:
 Authorization: Bearer <token>
 ```
 
-Supported roles:
+### Supported roles:
+
 ROLE_USER
 
 ROLE_DRIVER
 
-API Endpoints
+## API Endpoints
 
-Authentication
+### Authentication
 
-Register
+#### Register
 
 POST `/api/auth/register`
 
@@ -83,7 +84,7 @@ POST `/api/auth/register`
 }
 ```
 
-Login
+### Login
 
 POST /api/auth/login
 
@@ -95,9 +96,9 @@ Returns:
 }
 ```
 
-User Endpoints (ROLE_USER)
+## User Endpoints (ROLE_USER)
 
-Request a Ride
+### Request a Ride
 
 POST `/api/v1/rides`
 
@@ -108,25 +109,26 @@ POST `/api/v1/rides`
 }
 ```
 
-Get My Rides
+### Get My Rides
 GET `/api/v1/user/rides`
 
-Driver Endpoints (ROLE_DRIVER)
+## Driver Endpoints (ROLE_DRIVER)
 
-View Pending Rides
+### View Pending Rides
 
 GET `/api/v1/driver/rides/requests`
 
-Accept a Ride
+### Accept a Ride
 
 POST `/api/v1/driver/rides/{rideId}/accept`
 
-Complete Ride
+### Complete Ride
 
 POST `/api/v1/rides/{rideId}/complete`
 
 ## Data Models
-User
+
+### User
 
 ```json
 {
@@ -137,7 +139,7 @@ User
 }
 ```
 
-Ride
+### Ride
 
 ```json
 {
