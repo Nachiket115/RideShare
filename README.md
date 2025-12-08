@@ -64,13 +64,16 @@ Authorization: Bearer <token>
 
 Supported roles:
 ROLE_USER
+
 ROLE_DRIVER
 
 API Endpoints
+
 Authentication
 
 Register
-POST /api/auth/register
+
+POST `/api/auth/register`
 
 ```json
 {
@@ -81,7 +84,9 @@ POST /api/auth/register
 ```
 
 Login
+
 POST /api/auth/login
+
 Returns:
 
 ```json
@@ -91,8 +96,10 @@ Returns:
 ```
 
 User Endpoints (ROLE_USER)
+
 Request a Ride
-POST /api/v1/rides
+
+POST `/api/v1/rides`
 
 ```json
 {
@@ -102,17 +109,21 @@ POST /api/v1/rides
 ```
 
 Get My Rides
-GET /api/v1/user/rides
+GET `/api/v1/user/rides`
 
 Driver Endpoints (ROLE_DRIVER)
+
 View Pending Rides
-GET /api/v1/driver/rides/requests
+
+GET `/api/v1/driver/rides/requests`
 
 Accept a Ride
-POST /api/v1/driver/rides/{rideId}/accept
+
+POST `/api/v1/driver/rides/{rideId}/accept`
 
 Complete Ride
-POST /api/v1/rides/{rideId}/complete
+
+POST `/api/v1/rides/{rideId}/complete`
 
 ## Data Models
 User
