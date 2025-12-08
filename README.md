@@ -57,8 +57,9 @@ Authentication
 The application uses JWT for authentication.
 
 Send JWT tokens in the header:
-
+```makefile
 Authorization: Bearer <token>
+```
 
 Supported roles:
 ROLE_USER
@@ -70,28 +71,35 @@ Authentication
 Register
 POST /api/auth/register
 
+```json
 {
   "username": "user1",
   "password": "1234",
   "role": "ROLE_USER"
 }
+```
 
 Login
 POST /api/auth/login
 Returns:
 
+```json
 {
   "token": "your_jwt_token"
 }
+```
 
 User Endpoints (ROLE_USER)
 Request a Ride
 POST /api/v1/rides
 
+```json
 {
   "pickupLocation": "Koramangala",
   "dropLocation": "Indiranagar"
 }
+```
+
 Get My Rides
 GET /api/v1/user/rides
 
@@ -108,15 +116,18 @@ POST /api/v1/rides/{rideId}/complete
 ## Data Models
 User
 
+```json
 {
   "id": "string",
   "username": "string",
   "password": "string",
   "role": "ROLE_USER or ROLE_DRIVER"
 }
+```
 
 Ride
 
+```json
 {
   "id": "string",
   "userId": "string",
@@ -126,3 +137,4 @@ Ride
   "status": "REQUESTED / ACCEPTED / COMPLETED",
   "createdAt": "date"
 }
+```
