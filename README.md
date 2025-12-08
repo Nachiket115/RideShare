@@ -64,14 +64,15 @@ ROLE_DRIVER
 
 API Endpoints
 Authentication
+
 Register
 POST /api/auth/register
 
-{
+`{
   "username": "user1",
   "password": "1234",
   "role": "ROLE_USER"
-}
+}`
 
 Login
 POST /api/auth/login
