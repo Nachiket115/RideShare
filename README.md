@@ -54,6 +54,7 @@ Tomcat started on port 8081
 ```
 
 Authentication
+
 The application uses JWT for authentication.
 
 Send JWT tokens in the header:
