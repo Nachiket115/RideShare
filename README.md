@@ -38,30 +38,31 @@ src
         └── application.properties
 ```
 
-##Running the Project
+## Running the Project
 
-1. Start MongoDB
-Ensure MongoDB is running locally:
-mongodb://localhost:27017/rideshare
+1. **Start MongoDB**  
+   Ensure MongoDB is running locally:  
+   `mongodb://localhost:27017/rideshare`
 
-2. Start the Spring Boot App
-Run:
-./mvnw spring-boot:run
-
+2. **Start the Spring Boot App**  
+   Run:  
+   ```bash
+   ./mvnw spring-boot:run
 If successful, you should see:
 Tomcat started on port 8081
 
-##Authentication
+Authentication
 The application uses JWT for authentication.
 
 Send JWT tokens in the header:
+
 Authorization: Bearer <token>
 
 Supported roles:
 ROLE_USER
 ROLE_DRIVER
 
-##API Endpoints
+API Endpoints
 Authentication
 Register
 POST /api/auth/register
@@ -80,7 +81,7 @@ Returns:
   "token": "your_jwt_token"
 }
 
-##User Endpoints (ROLE_USER)
+User Endpoints (ROLE_USER)
 Request a Ride
 POST /api/v1/rides
 
@@ -91,17 +92,17 @@ POST /api/v1/rides
 Get My Rides
 GET /api/v1/user/rides
 
-##Driver Endpoints (ROLE_DRIVER)
+Driver Endpoints (ROLE_DRIVER)
 View Pending Rides
 GET /api/v1/driver/rides/requests
 
-Accept Ride
+Accept a Ride
 POST /api/v1/driver/rides/{rideId}/accept
 
 Complete Ride
 POST /api/v1/rides/{rideId}/complete
 
-##Data Models
+## Data Models
 User
 
 {
